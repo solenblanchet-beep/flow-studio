@@ -183,6 +183,11 @@
   /* Mode sombre : les blocs sombres gardent leurs couleurs claires-sur-sombre */
   [data-theme="dark"] .article-cta { --noir: #0F0F0F; --blanc: #F7F5F2; --beige: #EAE6E1; --taupe: #B5ADA5; }
 </style>
+<style>
+  /* Fil d'Ariane : c'est un <nav>, il ne doit pas hériter du menu fixe */
+  nav.breadcrumb{position:static;z-index:auto;justify-content:flex-start;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:none;}
+  [data-theme="dark"] nav.breadcrumb{background:none !important;border-bottom:none;}
+</style>
 </head>
 <body>
 <nav>
